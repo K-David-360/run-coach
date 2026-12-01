@@ -5,54 +5,6 @@ X-WR-CALNAME:Run Coach
 X-WR-CALDESC:Your personalised running and strength plan
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:🏋️ Push
-DESCRIPTION:About 45–55 min.\n\nSquat 3 x 5–8\nIncline dumbbell press 3
- –4 x 8–10\nSuperset: chest-supported row 3 x 8–10 + lateral raise 3 
- x 10–15\nTriceps pushdown 2 x 10–12\n\nJumps: 3 x 10 countermovement j
- umps (weekly target 90). Land softly\, rest 30-60 s.
-UID:rc-strength-2026-11-23-mon@runcoach
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:🏋️ Pull
-DESCRIPTION:About 45–55 min.\n\nTrap-bar deadlift 3 x 5\nPulldown or pull
- -up 3 x 8–10\nSuperset: overhead press 3 x 8–10 + face pull 3 x 12–1
- 5\nIncline dumbbell curl 2–3 x 10–12\n\nJumps: 3 x 10 countermovement 
- jumps (weekly target 90). Land softly\, rest 30-60 s.
-UID:rc-strength-2026-11-25-wed@runcoach
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:🏋️ Full
-DESCRIPTION:About 45–55 min.\n\nLeg press or split squat 3 x 8\nBench 3 x
-  8–10\nSuperset: single-arm row 3 x 8–10 + lateral raise 3 x 10–15\n
- Superset: hammer curl + overhead triceps extension 2 x 10–12\nFarmer car
- ries 2 x 30–40 m if time allows\n\nJumps: 3 x 10 countermovement jumps (
- weekly target 90). Land softly\, rest 30-60 s.
-UID:rc-strength-2026-11-27-fri@runcoach
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:⛔️ 🚶 Recovery Walk — 38 mins
-DESCRIPTION:5 mins walking warm up\n\n28 mins in Zone 1\n\n5 mins walking c
- ool down
-UID:rc-run-2026-11-24-A@runcoach
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:🏃‍♂️ Progression Run — 43 mins
-DESCRIPTION:5 mins walking warm up\n\n25 mins in Zone 2\n8 mins in Zone 3\n
- \n5 mins walking cool down\n\nOptional: an easy Zone 2 run or a 30–45 mi
- n incline walk. Skip it if sleep or HRV is down.
-UID:rc-run-2026-11-28-B@runcoach
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:⛔️ 🏋️ Push
@@ -89,8 +41,8 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:⛔️ 🏃‍♂️ Deload Run — 34 mins
-DESCRIPTION:5 mins walking warm up\n\n24 mins in Zone 2\n\n5 mins walking c
+SUMMARY:⛔️ 🚶 Recovery Walk — 38 mins
+DESCRIPTION:5 mins walking warm up\n\n28 mins in Zone 1\n\n5 mins walking c
  ool down
 UID:rc-run-2026-12-01-A@runcoach
 END:VEVENT
@@ -198,5 +150,53 @@ DESCRIPTION:5 mins walking warm up\n\n19 mins in Zone 2\n8 mins in Zone 3\n
  \n5 mins walking cool down\n\nOptional: an easy Zone 2 run or a 30–45 mi
  n incline walk. Skip it if sleep or HRV is down.
 UID:rc-run-2026-12-19-B@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🏋️ Push
+DESCRIPTION:About 45–55 min.\n\nSquat 3 x 5–8\nIncline dumbbell press 3
+ –4 x 8–10\nSuperset: chest-supported row 3 x 8–10 + lateral raise 3 
+ x 10–15\nTriceps pushdown 2 x 10–12\n\nJumps: 3 x 10 countermovement j
+ umps (weekly target 90). Land softly\, rest 30-60 s.
+UID:rc-strength-2026-12-21-mon@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🏋️ Pull
+DESCRIPTION:About 45–55 min.\n\nTrap-bar deadlift 3 x 5\nPulldown or pull
+ -up 3 x 8–10\nSuperset: overhead press 3 x 8–10 + face pull 3 x 12–1
+ 5\nIncline dumbbell curl 2–3 x 10–12\n\nJumps: 3 x 10 countermovement 
+ jumps (weekly target 90). Land softly\, rest 30-60 s.
+UID:rc-strength-2026-12-23-wed@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🏋️ Full
+DESCRIPTION:About 45–55 min.\n\nLeg press or split squat 3 x 8\nBench 3 x
+  8–10\nSuperset: single-arm row 3 x 8–10 + lateral raise 3 x 10–15\n
+ Superset: hammer curl + overhead triceps extension 2 x 10–12\nFarmer car
+ ries 2 x 30–40 m if time allows\n\nJumps: 3 x 10 countermovement jumps (
+ weekly target 90). Land softly\, rest 30-60 s.
+UID:rc-strength-2026-12-25-fri@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🏃‍♂️ Easy Run — 40 mins
+DESCRIPTION:5 mins walking warm up\n\n30 mins in Zone 2\n\n5 mins walking c
+ ool down
+UID:rc-run-2026-12-22-A@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:🏃‍♂️ Progression Run — 40 mins
+DESCRIPTION:5 mins walking warm up\n\n22 mins in Zone 2\n8 mins in Zone 3\n
+ \n5 mins walking cool down\n\nOptional: an easy Zone 2 run or a 30–45 mi
+ n incline walk. Skip it if sleep or HRV is down.
+UID:rc-run-2026-12-26-B@runcoach
 END:VEVENT
 END:VCALENDAR
