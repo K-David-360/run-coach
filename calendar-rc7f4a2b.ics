@@ -5,64 +5,14 @@ X-WR-CALNAME:Run Coach
 X-WR-CALDESC:Your personalised running and strength plan
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:⛔️ 🏋️ Push
-DESCRIPTION:Shorter session: half the sets.\n\nSquat 3 x 5–8\nIncline dum
- bbell press 3–4 x 8–10\nSuperset: chest-supported row 3 x 8–10 + lat
- eral raise 3 x 10–15\nTriceps pushdown 2 x 10–12\n\nJumps: none this w
- eek (deload).\n\nDeload week — keep the same weight as planned. Cut your
-  sets to 50% of normal.
-UID:rc-strength-2026-11-30-mon@runcoach
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:⛔️ 🏋️ Pull
-DESCRIPTION:Shorter session: half the sets.\n\nTrap-bar deadlift 3 x 5\nPul
- ldown or pull-up 3 x 8–10\nSuperset: overhead press 3 x 8–10 + face pu
- ll 3 x 12–15\nIncline dumbbell curl 2–3 x 10–12\n\nJumps: none this 
- week (deload).\n\nDeload week — keep the same weight as planned. Cut you
- r sets to 50% of normal.
-UID:rc-strength-2026-12-02-wed@runcoach
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:⛔️ 🏋️ Full
-DESCRIPTION:Shorter session: half the sets.\n\nLeg press or split squat 3 x
-  8\nBench 3 x 8–10\nSuperset: single-arm row 3 x 8–10 + lateral raise 
- 3 x 10–15\nSuperset: hammer curl + overhead triceps extension 2 x 10–1
- 2\nFarmer carries 2 x 30–40 m if time allows\n\nJumps: none this week (d
- eload).\n\nDeload week — keep the same weight as planned. Cut your sets 
- to 50% of normal.
-UID:rc-strength-2026-12-04-fri@runcoach
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:⛔️ 🚶 Recovery Walk — 38 mins
-DESCRIPTION:5 mins walking warm up\n\n28 mins in Zone 1\n\n5 mins walking c
- ool down
-UID:rc-run-2026-12-01-A@runcoach
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:⛔️ 🏃‍♂️ Deload Run — 34 mins
-DESCRIPTION:5 mins walking warm up\n\n24 mins in Zone 2\n\n5 mins walking c
- ool down\n\nOptional: an easy Zone 2 run or a 30–45 min incline walk. Sk
- ip it if sleep or HRV is down.
-UID:rc-run-2026-12-05-B@runcoach
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:🏋️ Push
+SUMMARY:⛔️ 🏋️ Push
 DESCRIPTION:About 45–55 min.\n\nSquat 3 x 5–8\nIncline dumbbell press 3
  –4 x 8–10\nSuperset: chest-supported row 3 x 8–10 + lateral raise 3 
- x 10–15\nTriceps pushdown 2 x 10–12\n\nJumps: 3 x 10 countermovement j
- umps (weekly target 90). Land softly\, rest 30-60 s.
+ x 10–15\nTriceps pushdown 2 x 10–12\n\nJumps: skip this week.\n\n⛔
+ ️ Deload week — keep the same weight as planned. Cut your sets to 50% 
+ of normal.
 UID:rc-strength-2026-12-07-mon@runcoach
 END:VEVENT
 BEGIN:VEVENT
@@ -71,8 +21,7 @@ DTEND;VALUE=DATE:20261210
 SUMMARY:🏋️ Pull
 DESCRIPTION:About 45–55 min.\n\nTrap-bar deadlift 3 x 5\nPulldown or pull
  -up 3 x 8–10\nSuperset: overhead press 3 x 8–10 + face pull 3 x 12–1
- 5\nIncline dumbbell curl 2–3 x 10–12\n\nJumps: 3 x 10 countermovement 
- jumps (weekly target 90). Land softly\, rest 30-60 s.
+ 5\nIncline dumbbell curl 2–3 x 10–12\n\nJumps: skip this week.
 UID:rc-strength-2026-12-09-wed@runcoach
 END:VEVENT
 BEGIN:VEVENT
@@ -82,8 +31,7 @@ SUMMARY:🏋️ Full
 DESCRIPTION:About 45–55 min.\n\nLeg press or split squat 3 x 8\nBench 3 x
   8–10\nSuperset: single-arm row 3 x 8–10 + lateral raise 3 x 10–15\n
  Superset: hammer curl + overhead triceps extension 2 x 10–12\nFarmer car
- ries 2 x 30–40 m if time allows\n\nJumps: 3 x 10 countermovement jumps (
- weekly target 90). Land softly\, rest 30-60 s.
+ ries 2 x 30–40 m if time allows\n\nJumps: skip this week.
 UID:rc-strength-2026-12-11-fri@runcoach
 END:VEVENT
 BEGIN:VEVENT
@@ -198,5 +146,152 @@ DESCRIPTION:5 mins walking warm up\n\n22 mins in Zone 2\n8 mins in Zone 3\n
  \n5 mins walking cool down\n\nOptional: an easy Zone 2 run or a 30–45 mi
  n incline walk. Skip it if sleep or HRV is down.
 UID:rc-run-2026-12-26-B@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🏋️ Push
+DESCRIPTION:About 45–55 min.\n\nSquat 3 x 5–8\nIncline dumbbell press 3
+ –4 x 8–10\nSuperset: chest-supported row 3 x 8–10 + lateral raise 3 
+ x 10–15\nTriceps pushdown 2 x 10–12\n\nJumps: 3 x 10 countermovement j
+ umps (weekly target 90). Land softly\, rest 30-60 s.
+UID:rc-strength-2026-12-28-mon@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🏋️ Pull
+DESCRIPTION:About 45–55 min.\n\nTrap-bar deadlift 3 x 5\nPulldown or pull
+ -up 3 x 8–10\nSuperset: overhead press 3 x 8–10 + face pull 3 x 12–1
+ 5\nIncline dumbbell curl 2–3 x 10–12\n\nJumps: 3 x 10 countermovement 
+ jumps (weekly target 90). Land softly\, rest 30-60 s.
+UID:rc-strength-2026-12-30-wed@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🏋️ Full
+DESCRIPTION:About 45–55 min.\n\nLeg press or split squat 3 x 8\nBench 3 x
+  8–10\nSuperset: single-arm row 3 x 8–10 + lateral raise 3 x 10–15\n
+ Superset: hammer curl + overhead triceps extension 2 x 10–12\nFarmer car
+ ries 2 x 30–40 m if time allows\n\nJumps: 3 x 10 countermovement jumps (
+ weekly target 90). Land softly\, rest 30-60 s.
+UID:rc-strength-2027-01-01-fri@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:🏃‍♂️ Easy Run — 42 mins
+DESCRIPTION:5 mins walking warm up\n\n32 mins in Zone 2\n\n5 mins walking c
+ ool down
+UID:rc-run-2026-12-29-A@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🏃‍♂️ Progression Run — 42 mins
+DESCRIPTION:5 mins walking warm up\n\n24 mins in Zone 2\n8 mins in Zone 3\n
+ \n5 mins walking cool down\n\nOptional: an easy Zone 2 run or a 30–45 mi
+ n incline walk. Skip it if sleep or HRV is down.
+UID:rc-run-2027-01-02-B@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:🏋️ Push
+DESCRIPTION:About 45–55 min.\n\nSquat 3 x 5–8\nIncline dumbbell press 3
+ –4 x 8–10\nSuperset: chest-supported row 3 x 8–10 + lateral raise 3 
+ x 10–15\nTriceps pushdown 2 x 10–12\n\nJumps: 3 x 10 countermovement j
+ umps (weekly target 90). Land softly\, rest 30-60 s.
+UID:rc-strength-2027-01-04-mon@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:🏋️ Pull
+DESCRIPTION:About 45–55 min.\n\nTrap-bar deadlift 3 x 5\nPulldown or pull
+ -up 3 x 8–10\nSuperset: overhead press 3 x 8–10 + face pull 3 x 12–1
+ 5\nIncline dumbbell curl 2–3 x 10–12\n\nJumps: 3 x 10 countermovement 
+ jumps (weekly target 90). Land softly\, rest 30-60 s.
+UID:rc-strength-2027-01-06-wed@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🏋️ Full
+DESCRIPTION:About 45–55 min.\n\nLeg press or split squat 3 x 8\nBench 3 x
+  8–10\nSuperset: single-arm row 3 x 8–10 + lateral raise 3 x 10–15\n
+ Superset: hammer curl + overhead triceps extension 2 x 10–12\nFarmer car
+ ries 2 x 30–40 m if time allows\n\nJumps: 3 x 10 countermovement jumps (
+ weekly target 90). Land softly\, rest 30-60 s.
+UID:rc-strength-2027-01-08-fri@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🏃‍♂️ Easy Run — 43 mins
+DESCRIPTION:5 mins walking warm up\n\n33 mins in Zone 2\n\n5 mins walking c
+ ool down
+UID:rc-run-2027-01-05-A@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🏃‍♂️ Progression Run — 43 mins
+DESCRIPTION:5 mins walking warm up\n\n25 mins in Zone 2\n8 mins in Zone 3\n
+ \n5 mins walking cool down\n\nOptional: an easy Zone 2 run or a 30–45 mi
+ n incline walk. Skip it if sleep or HRV is down.
+UID:rc-run-2027-01-09-B@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:⛔️ 🏋️ Push
+DESCRIPTION:Shorter session: half the sets.\n\nSquat 3 x 5–8\nIncline dum
+ bbell press 3–4 x 8–10\nSuperset: chest-supported row 3 x 8–10 + lat
+ eral raise 3 x 10–15\nTriceps pushdown 2 x 10–12\n\nJumps: none this w
+ eek (deload).\n\nDeload week — keep the same weight as planned. Cut your
+  sets to 50% of normal.
+UID:rc-strength-2027-01-11-mon@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:⛔️ 🏋️ Pull
+DESCRIPTION:Shorter session: half the sets.\n\nTrap-bar deadlift 3 x 5\nPul
+ ldown or pull-up 3 x 8–10\nSuperset: overhead press 3 x 8–10 + face pu
+ ll 3 x 12–15\nIncline dumbbell curl 2–3 x 10–12\n\nJumps: none this 
+ week (deload).\n\nDeload week — keep the same weight as planned. Cut you
+ r sets to 50% of normal.
+UID:rc-strength-2027-01-13-wed@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:⛔️ 🏋️ Full
+DESCRIPTION:Shorter session: half the sets.\n\nLeg press or split squat 3 x
+  8\nBench 3 x 8–10\nSuperset: single-arm row 3 x 8–10 + lateral raise 
+ 3 x 10–15\nSuperset: hammer curl + overhead triceps extension 2 x 10–1
+ 2\nFarmer carries 2 x 30–40 m if time allows\n\nJumps: none this week (d
+ eload).\n\nDeload week — keep the same weight as planned. Cut your sets 
+ to 50% of normal.
+UID:rc-strength-2027-01-15-fri@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:⛔️ 🏃‍♂️ Deload Run — 34 mins
+DESCRIPTION:5 mins walking warm up\n\n24 mins in Zone 2\n\n5 mins walking c
+ ool down
+UID:rc-run-2027-01-12-A@runcoach
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:⛔️ 🏃‍♂️ Deload Run — 34 mins
+DESCRIPTION:5 mins walking warm up\n\n24 mins in Zone 2\n\n5 mins walking c
+ ool down\n\nOptional: an easy Zone 2 run or a 30–45 min incline walk. Sk
+ ip it if sleep or HRV is down.
+UID:rc-run-2027-01-16-B@runcoach
 END:VEVENT
 END:VCALENDAR
