@@ -7,12 +7,10 @@ CALSCALE:GREGORIAN
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:⛔️ 🏋️ Push
+SUMMARY:🏋️ Push
 DESCRIPTION:About 45–55 min.\n\nSquat 3 x 5–8\nIncline dumbbell press 3
  –4 x 8–10\nSuperset: chest-supported row 3 x 8–10 + lateral raise 3 
- x 10–15\nTriceps pushdown 2 x 10–12\n\nJumps: skip this week.\n\n⛔
- ️ Deload week — keep the same weight as planned. Cut your sets to 50% 
- of normal.
+ x 10–15\nTriceps pushdown 2 x 10–12\n\nJumps: skip this week.
 UID:rc-strength-2026-12-07-mon@runcoach
 END:VEVENT
 BEGIN:VEVENT
@@ -37,8 +35,8 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:🏃‍♂️ Easy Run — 35 mins
-DESCRIPTION:5 mins walking warm up\n\n25 mins in Zone 2\n\n5 mins walking c
+SUMMARY:⛔️ 🏃‍♂️ Deload Run — 28 mins
+DESCRIPTION:5 mins walking warm up\n\n18 mins in Zone 2\n\n5 mins walking c
  ool down
 UID:rc-run-2026-12-08-A@runcoach
 END:VEVENT
