@@ -35,8 +35,8 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:🏃‍♂️ Easy Run — 40 mins
-DESCRIPTION:5 mins walking warm up\n\n30 mins in Zone 2\n\n5 mins walking c
+SUMMARY:⬇️ 🏃‍♂️ Easy Run — 36 mins
+DESCRIPTION:5 mins walking warm up\n\n26 mins in Zone 2\n\n5 mins walking c
  ool down
 UID:rc-run-2026-12-22-A@runcoach
 END:VEVENT
