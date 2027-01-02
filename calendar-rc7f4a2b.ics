@@ -46,8 +46,8 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:🏃‍♂️ Progression Run — 42 mins
-DESCRIPTION:5 mins walking warm up\n\n24 mins in Zone 2\n8 mins in Zone 3\n
+SUMMARY:⬆️ 🏃‍♂️ Progression Run — 46 mins
+DESCRIPTION:5 mins walking warm up\n\n28 mins in Zone 2\n8 mins in Zone 3\n
  \n5 mins walking cool down\n\nOptional: an easy Zone 2 run or a 30–45 mi
  n incline walk. Skip it if sleep or HRV is down.
 UID:rc-run-2027-01-02-B@runcoach
